@@ -3,7 +3,7 @@
     "Author": "ari",
     "Name": "Babel",
     "InternalName": "Babel",
-    "AssemblyVersion": "0.6.1.0",
+    "AssemblyVersion": "0.7.0.0",
     "Description": "Translates player chat (Say, Party, FC, CWLS, Tells, and more) using a small local AI model or your own API key, with a reply box for translating back. Includes JP and CN FFXIV glossaries and casual tone options.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/Babel",
@@ -26,10 +26,10 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798446027,
+    "LastUpdate": 1798461183,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.6.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.6.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.6.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip"
   }
 ]
