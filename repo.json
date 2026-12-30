@@ -3,8 +3,8 @@
     "Author": "ari",
     "Name": "Babel",
     "InternalName": "Babel",
-    "AssemblyVersion": "0.8.0.0",
-    "Description": "Translates player chat (Say, Party, FC, CWLS, Tells, and more) using a small local AI model or your own API key, with a reply box for translating back. Includes JP and CN FFXIV glossaries and casual tone options.",
+    "AssemblyVersion": "0.9.1.0",
+    "Description": "Translates player chat and Party Finder listings using a local AI or your own API key, with a reply box to translate back. Tuned for casual EN <-> JP chat, with built-in JP/CN FFXIV glossaries.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/Babel",
     "Tags": [
@@ -22,22 +22,23 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png",
-    "Punchline": "Translate FFXIV chat locally or with an API key.",
+    "Punchline": "Chat and Party Finder translator for FFXIV.",
+    "Changelog": "v0.9.0\n- Party Finder translator (/babel pf): translate foreign PF descriptions right inside Babel.\n- Raid macro batching: combines multi-line raid macros into one clean translation instead of flooding chat.\n- Chat context: uses the last few lines in a channel so short replies make more sense (Qwen & API models).\n- Quick glossary add: right-click any message in Live Chat or Party Finder to add a word and re-translate it right away.\n- Idle auto-stop: optionally stops the local AI when chat is quiet to free GPU memory, then wakes it up on the next message.",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798608471,
+    "LastUpdate": 1798658185,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.8.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.8.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.8.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.9.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.9.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.9.1/latest.zip"
   },
   {
     "Author": "ari (forked from Tischel's TPie)",
     "Name": "Cherry Pie",
     "InternalName": "CherryPie",
-    "AssemblyVersion": "1.8.0.0",
-    "Description": "A fork of Tischel's TPie with a big performance overhaul, a new floating Grid (Dropdown) layout, redesigned settings with drag-to-reorder and custom fonts/styling, slash-command autocomplete, multiline macros, smoother animations, and one-click TPie import. Lets you summon radial or grid hotbars for Actions, Items, Gear Sets, Macros, Emotes, Commands, and nested menus.",
+    "AssemblyVersion": "1.8.1.0",
+    "Description": "Summon radial rings or floating button grids for Actions, Items, Gear Sets, Macros, Emotes, Commands, Mounts, Minions, Waymarks, and nested menus. Forked from TPie with one-click TPie import.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/CherryPie",
     "Tags": [
@@ -51,14 +52,14 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png",
-    "Punchline": "Customizable radial/grid hotbars with more QoL!",
+    "Punchline": "Radial and grid hotbars for FFXIV.",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798656953,
+    "LastUpdate": 1798658183,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.8.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.8.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.8.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.8.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.8.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.8.1/latest.zip"
   }
 ]
