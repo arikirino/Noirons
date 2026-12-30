@@ -37,7 +37,7 @@
     "Name": "Cherry Pie",
     "InternalName": "CherryPie",
     "AssemblyVersion": "1.7.0.0",
-    "Description": "Performance-focused fork of TPie with customizable hotbars for Actions, Items, Gear Sets, Macros, Emotes, and Commands.",
+    "Description": "A fork of Tischel's TPie with a big performance overhaul, a new floating Grid (Dropdown) layout, redesigned settings with drag-to-reorder and custom fonts/styling, slash-command autocomplete, multiline macros, smoother animations, and one-click TPie import. Lets you summon radial or grid hotbars for Actions, Items, Gear Sets, Macros, Emotes, Commands, and nested menus.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/CherryPie",
     "Tags": [
@@ -51,7 +51,7 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": null,
-    "Punchline": "Fast, customizable radial and grid hotbars.",
+    "Punchline": "Fork of TPie with grid hotbars, redesigned UI, and much better performance.",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
