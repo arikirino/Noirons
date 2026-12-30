@@ -3,7 +3,7 @@
     "Author": "ari",
     "Name": "Babel",
     "InternalName": "Babel",
-    "AssemblyVersion": "0.7.0.0",
+    "AssemblyVersion": "0.8.0.0",
     "Description": "Translates player chat (Say, Party, FC, CWLS, Tells, and more) using a small local AI model or your own API key, with a reply box for translating back. Includes JP and CN FFXIV glossaries and casual tone options.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/Babel",
@@ -26,17 +26,17 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798461183,
+    "LastUpdate": 1798608471,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.8.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.8.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.8.0/latest.zip"
   },
   {
     "Author": "ari (forked from Tischel's TPie)",
     "Name": "Cherry Pie",
     "InternalName": "CherryPie",
-    "AssemblyVersion": "1.7.0.0",
+    "AssemblyVersion": "1.7.4.0",
     "Description": "A fork of Tischel's TPie with a big performance overhaul, a new floating Grid (Dropdown) layout, redesigned settings with drag-to-reorder and custom fonts/styling, slash-command autocomplete, multiline macros, smoother animations, and one-click TPie import. Lets you summon radial or grid hotbars for Actions, Items, Gear Sets, Macros, Emotes, Commands, and nested menus.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/CherryPie",
@@ -50,15 +50,15 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "IconUrl": null,
-    "Punchline": "Fork of TPie with grid hotbars, redesigned UI, and much better performance.",
+    "IconUrl": "https://raw.githubusercontent.com/arikirino/CherryPie/master/CherryPie/Media/icon.png",
+    "Punchline": "Customizable radial/grid hotbars with more QoL!",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798605048,
+    "LastUpdate": 1798610114,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.7.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.7.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.7.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.7.4/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.7.4/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.7.4/latest.zip"
   }
 ]
