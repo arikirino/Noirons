@@ -36,7 +36,7 @@
     "Author": "ari (forked from Tischel's TPie)",
     "Name": "Cherry Pie",
     "InternalName": "CherryPie",
-    "AssemblyVersion": "1.7.4.0",
+    "AssemblyVersion": "1.8.0.0",
     "Description": "A fork of Tischel's TPie with a big performance overhaul, a new floating Grid (Dropdown) layout, redesigned settings with drag-to-reorder and custom fonts/styling, slash-command autocomplete, multiline macros, smoother animations, and one-click TPie import. Lets you summon radial or grid hotbars for Actions, Items, Gear Sets, Macros, Emotes, Commands, and nested menus.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/CherryPie",
@@ -55,10 +55,10 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798610114,
+    "LastUpdate": 1798656953,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.7.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.7.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.7.4/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.8.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.8.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.8.0/latest.zip"
   }
 ]
