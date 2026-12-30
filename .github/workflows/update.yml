@@ -26,12 +26,33 @@ jobs:
           $all = [System.Collections.Generic.List[object]]::new()
 
           foreach ($slug in $repos) {
-            $url = "https://raw.githubusercontent.com/$slug/main/repo.json"
-            Write-Host "Fetching $url"
-            $entries = Invoke-RestMethod -Uri $url
+            if ($slug -match '^([^@]+)@(.+)$') {
+              $repo = $Matches[1]
+              $branches = @($Matches[2])
+            } else {
+              $repo = $slug
+              $branches = @("main", "master")
+            }
+
+            $entries = $null
+            foreach ($branch in $branches) {
+              $url = "https://raw.githubusercontent.com/$repo/$branch/repo.json"
+              Write-Host "Fetching $url"
+              try {
+                $entries = Invoke-RestMethod -Uri $url
+                break
+              } catch {
+                Write-Host "Not found on branch '$branch': $($_.Exception.Message)"
+              }
+            }
+
+            if ($null -eq $entries) {
+              throw "Failed to fetch repo.json for $slug"
+            }
+
             if ($entries -is [System.Array]) {
               foreach ($item in $entries) { $all.Add($item) }
-            } elseif ($null -ne $entries) {
+            } else {
               $all.Add($entries)
             }
           }

@@ -13,3 +13,4 @@ Custom Dalamud plugin repository for FFXIV.
 
 ## Plugins
 - **[Babel](https://github.com/arikirino/Babel):** Translate player chat locally with a small AI model or your own API key.
+- **[Cherry Pie](https://github.com/arikirino/CherryPie):** Fast, customizable radial and grid hotbars (fork of TPie).

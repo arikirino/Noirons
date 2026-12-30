@@ -31,5 +31,34 @@
     "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.7.0/latest.zip"
+  },
+  {
+    "Author": "ari (forked from Tischel's TPie)",
+    "Name": "Cherry Pie",
+    "InternalName": "CherryPie",
+    "AssemblyVersion": "1.7.0.0",
+    "Description": "Performance-focused fork of TPie with customizable hotbars for Actions, Items, Gear Sets, Macros, Emotes, and Commands.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/arikirino/CherryPie",
+    "Tags": [
+      "UI",
+      "hotbar",
+      "radial"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": null,
+    "Punchline": "Fast, customizable radial and grid hotbars.",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798605048,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://github.com/arikirino/CherryPie/releases/download/v1.7.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/CherryPie/releases/download/v1.7.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/CherryPie/releases/download/v1.7.0/latest.zip"
   }
 ]
