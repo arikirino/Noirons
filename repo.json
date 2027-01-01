@@ -3,7 +3,7 @@
     "Author": "ari",
     "Name": "Babel",
     "InternalName": "Babel",
-    "AssemblyVersion": "0.12.4.0",
+    "AssemblyVersion": "0.13.1.0",
     "Description": "Translates player chat and Party Finder listings using a local AI or your own API key, with a reply box to translate back. Tuned for casual EN <-> JP chat, with built-in JP/CN FFXIV glossaries.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/Babel",
@@ -23,15 +23,15 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/arikirino/Babel/main/assets/icon.png",
     "Punchline": "Chat and Party Finder translator for FFXIV.",
-    "Changelog": "v0.11.0\n- Built-in retrained HY-MT 1.8B FFXIV models are now the default: one-click download for Balanced (Q4_K_M), Quality (Q6_K), and High (Q8_0) right in Settings > Model and the Setup Guide.\n- Tuned for JP Party Finder shorthand, gil amounts, schedules, and everyday JP/EN/CN chat.\n- Upgrading from an older version: open Settings > Model, switch to an HY-MT 1.8B FFXIV model, download it, and delete your old stock HY-MT1.5-1.8B file under Downloaded Models to free disk space.",
+    "Changelog": "v0.13.1\n- Minor UI fixes.",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798741033,
+    "LastUpdate": 1798781730,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.12.4/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.12.4/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.12.4/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/Babel/releases/download/v0.13.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/Babel/releases/download/v0.13.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/Babel/releases/download/v0.13.1/latest.zip"
   },
   {
     "Author": "ari (forked from Tischel's TPie)",
@@ -66,7 +66,7 @@
     "Author": "ari",
     "Name": "Swapperino",
     "InternalName": "Swapperino",
-    "AssemblyVersion": "0.2.2.0",
+    "AssemblyVersion": "0.3.1.0",
     "Description": "Swap all the gear, accessories, weapons, or emotes in a Penumbra mod in one go. Lists every item the mod changes in one table, lets you fill slots from what you're wearing, and saves a copy so your original mod stays untouched.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/arikirino/Swapperino",
@@ -86,14 +86,14 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/arikirino/Swapperino/main/assets/icon.png",
     "Punchline": "Swap all the gear or emotes in a Penumbra mod at once.",
-    "Changelog": "v0.2.2\n- Fixed a crash when a pose or emote icon has no HiRes texture.\n- Automatically separates emote/animation mods into the Emotes & Anims tab and keeps non-emote mods on Gear & Items.",
+    "Changelog": "v0.3.1\n- Fixed the plugin icon so the top and bottom arrows are symmetrical and consistent.",
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798748435,
+    "LastUpdate": 1798780425,
     "DownloadCount": 0,
-    "DownloadLinkInstall": "https://github.com/arikirino/Swapperino/releases/download/v0.2.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/arikirino/Swapperino/releases/download/v0.2.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/arikirino/Swapperino/releases/download/v0.2.2/latest.zip"
+    "DownloadLinkInstall": "https://github.com/arikirino/Swapperino/releases/download/v0.3.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/arikirino/Swapperino/releases/download/v0.3.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/arikirino/Swapperino/releases/download/v0.3.1/latest.zip"
   }
 ]
